@@ -1,0 +1,10 @@
+# Never commit secrets
+.env
+
+# Generated index and Python cache
+index/
+__pycache__/
+*.pyc
+
+# Don't commit copyrighted course PDFs
+papers/*.pdf
